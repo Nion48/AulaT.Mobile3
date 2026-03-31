@@ -1,25 +1,17 @@
-import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
+import LoginN from '@/components/LoginN';
+import { StyleSheet, View } from 'react-native';
 
-export default function LoginN(){
+export default function loginN(){
     return(
         <View style={styles.container}>
-            <Text style={styles.titulo}>Área Restrita</Text>
-            <TextInput style={styles.input} />
-            <TextInput style={styles.input} secureTextEntry={true} />
-            <TouchableOpacity style={styles.botao}>
-                <Text style={styles.titulo}>Fazer.Login</Text>
-            </TouchableOpacity>
+            <LoginN></LoginN>
         </View>
     );
 }
 
 const styles = StyleSheet.create({
     container:{
-        flex: 1,
-        backgroundColor: 'pink',
-        alignItems: 'center',
-        justifyContent: 'center',
-        padding: 20,
+        
     },
     titulo:{
         fontFamily: 'times new roman',
